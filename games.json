@@ -1,0 +1,122 @@
+{
+  "format": "bgparty.source@1",
+  "name": "BGParty 扩展游戏站",
+  "games": [
+    {
+      "metadata": {
+        "id": "infinity-gauntlet",
+        "uuid": "83a5fb2d-29f0-43bf-a549-2243c06a8a14",
+        "labels": {
+          "zh": {
+            "name": "漫威：无限手套",
+            "desc": "1v多非对称情书推理对抗：1名灭霸收集六颗无限宝石打响指，1至5名复仇者英雄联手围剿。",
+            "rules": "1名玩家扮演灭霸，其余1至5名玩家组成英雄队。灭霸起手2张、英雄每人起手1张，由灭霸先手顺时针轮流抽1打1。通过猜测、暗查、力量标记（+2）与秘密战斗削减对方生命轨：英雄队固定6血，灭霸按总人数为4至7血。英雄将灭霸生命归零即胜；灭霸将英雄队生命归零，或在自己回合内凑齐全部6颗无限宝石（面前明牌与/或手牌）打响指即胜。"
+          },
+          "en": {
+            "name": "Infinity Gauntlet: A Love Letter Game",
+            "desc": "One-vs-many Marvel deduction battle: 1 Thanos hunts the six Infinity Stones to Snap while 1–5 Heroes unite to stop him.",
+            "rules": "One player becomes Thanos (2-card hand) while 1–5 others team up as Heroes (1-card hand each). Thanos goes first, then turns proceed clockwise: draw 1 and play 1. Use guesses, secret peeks, +2 power tokens, and secret fights to drain the enemy life track (Heroes start at 6; Thanos starts at 4–7 by player count). Heroes win by reducing Thanos to 0 life; Thanos wins by draining Heroes to 0 or snapping during his turn with all 6 Infinity Stones in play and/or in hand."
+          }
+        },
+        "icon": "💎",
+        "iconPath": "games/infinity-gauntlet/cover-1ff2531dc2b6986086a0.webp",
+        "minPlayers": 2,
+        "maxPlayers": 6,
+        "bestPlayers": [
+          4,
+          5,
+          6
+        ],
+        "accent": "#e5a324",
+        "hotseat": "cover",
+        "tier": "released",
+        "releasedAt": "2026-12-19T19:50:00+08:00",
+        "mechanics": [
+          "deduction",
+          "hand-management",
+          "set-collection"
+        ],
+        "interactionTags": [
+          "team-based",
+          "communication-limits"
+        ],
+        "search": {
+          "py": "man wei wu xian shou tao qing shu infinity gauntlet love letter marvel thanos",
+          "init": "mwwxst wxst ig"
+        },
+        "capabilities": {
+          "bot": true,
+          "ai": false,
+          "options": true,
+          "guide": true
+        }
+      },
+      "release": {
+        "url": "games/infinity-gauntlet/game-d22c5838c39cc8889492-20261219T150913818Z.zip",
+        "sha256": "f0f5896950abc738e8a4fb78db78afc3701e6352a482d77f9e2c783b45c67ed3",
+        "bytes": 162893,
+        "id": "infinity-gauntlet",
+        "version": "d22c5838c39cc8889492-20261219T150913818Z",
+        "sdkMajor": 1,
+        "sdkApi": 4
+      },
+      "releaseRevision": 1
+    },
+    {
+      "metadata": {
+        "id": "texas-holdem",
+        "uuid": "6019d7fa-0180-42bb-b3e9-10186cacc1d2",
+        "labels": {
+          "zh": {
+            "name": "皇家德州扑克",
+            "desc": "高定沙龙无限注德州扑克，支持锦标淘汰赛与固定手数积分赛。",
+            "rules": "每位玩家获发两张私有底牌，经过翻牌前、翻牌、转牌、河牌四轮下注，与五张公共牌组合出最佳五张牌型争夺底池。支持全下边池结算、淘汰锦标赛与固定手数积分赛。"
+          },
+          "en": {
+            "name": "Grand Salon Hold'em",
+            "desc": "No-Limit Texas Hold'em crafted in a refined Monte Carlo private salon with tournament and fixed-hands modes.",
+            "rules": "Each player receives two private hole cards and bets across Preflop, Flop, Turn, and River to make the best 5-card poker hand using five community cards. Supports full side-pot settlement, elimination tournaments, and fixed-hand matches."
+          }
+        },
+        "icon": "♠️",
+        "iconPath": "games/texas-holdem/cover-15932a7e1da1c2854339.svg",
+        "minPlayers": 2,
+        "maxPlayers": 8,
+        "bestPlayers": [
+          4,
+          6,
+          8
+        ],
+        "accent": "#c9a25e",
+        "hotseat": "cover",
+        "tier": "released",
+        "releasedAt": "2026-11-13T12:00:00+08:00",
+        "mechanics": [
+          "betting",
+          "hand-management",
+          "push-your-luck"
+        ],
+        "interactionTags": [],
+        "search": {
+          "py": "huang jia de zhou pu ke dezhoupuke holdem",
+          "init": "hjdzpk dzpk"
+        },
+        "capabilities": {
+          "bot": true,
+          "ai": false,
+          "options": true,
+          "guide": true
+        }
+      },
+      "release": {
+        "url": "games/texas-holdem/game-4828c916e0fc633cd58a-20261219T150915895Z.zip",
+        "sha256": "f553bb74df3bc9593258c8a4e6e6eb52e1a89c2cc5683e08ed211cef13712391",
+        "bytes": 51636,
+        "id": "texas-holdem",
+        "version": "4828c916e0fc633cd58a-20261219T150915895Z",
+        "sdkMajor": 1
+      },
+      "releaseRevision": 1
+    }
+  ]
+}

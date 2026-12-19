@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="salonBg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#154d3c"/>
+      <stop offset="52%" stop-color="#0a2920"/>
+      <stop offset="100%" stop-color="#090b0a"/>
+    </radialGradient>
+    <radialGradient id="pendantLight" cx="50%" cy="30%" r="52%">
+      <stop offset="0%" stop-color="#fff0d4" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#d4af6a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6e3b4"/>
+      <stop offset="45%" stop-color="#d4a857"/>
+      <stop offset="100%" stop-color="#8a6121"/>
+    </linearGradient>
+    <linearGradient id="ivoryCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="65%" stop-color="#f6efe1"/>
+      <stop offset="100%" stop-color="#e5d8be"/>
+    </linearGradient>
+    <linearGradient id="velvetBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b1219"/>
+      <stop offset="100%" stop-color="#12070a"/>
+    </linearGradient>
+    <linearGradient id="crimsonChip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c92a3e"/>
+      <stop offset="100%" stop-color="#7c1522"/>
+    </linearGradient>
+    <filter id="deepShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <filter id="chipShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+
+  <!-- Smoked Emerald Salon Backdrop -->
+  <rect width="512" height="512" rx="92" fill="url(#salonBg)"/>
+  <rect width="512" height="512" rx="92" fill="url(#pendantLight)"/>
+
+  <!-- Recessed Brass Betting Ellipse -->
+  <ellipse cx="256" cy="272" rx="206" ry="152" stroke="url(#brassGrad)" stroke-opacity="0.32" stroke-width="2"/>
+  <ellipse cx="256" cy="272" rx="194" ry="140" stroke="url(#brassGrad)" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- Left Card: Monarch Foil Back (Tilted -14 deg) -->
+  <g transform="translate(194 246) rotate(-14)" filter="url(#deepShadow)">
+    <rect x="-78" y="-114" width="156" height="228" rx="18" fill="url(#ivoryCard)"/>
+    <rect x="-71" y="-107" width="142" height="214" rx="13" fill="url(#velvetBack)" stroke="url(#brassGrad)" stroke-width="2"/>
+    <rect x="-62" y="-98" width="124" height="196" rx="9" stroke="url(#brassGrad)" stroke-opacity="0.55" stroke-width="1"/>
+    <!-- Art-Deco Trellis -->
+    <path d="M0 -84 L48 0 L0 84 L-48 0 Z" stroke="url(#brassGrad)" stroke-opacity="0.65" stroke-width="1.5"/>
+    <path d="M0 -56 L30 0 L0 56 L-30 0 Z" stroke="url(#brassGrad)" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="14" fill="#180a0e" stroke="url(#brassGrad)" stroke-width="1.8"/>
+    <path d="M0 -7 L6 0 L0 7 L-6 0 Z" fill="url(#brassGrad)"/>
+  </g>
+
+  <!-- Right Card: Warm Ivory Ace of Spades (Tilted +10 deg) -->
+  <g transform="translate(300 236) rotate(10)" filter="url(#deepShadow)">
+    <rect x="-80" y="-116" width="160" height="232" rx="18" fill="url(#ivoryCard)" stroke="#d6c5a3" stroke-width="2"/>
+    <rect x="-71" y="-107" width="142" height="214" rx="12" stroke="#c9a25e" stroke-opacity="0.32" stroke-width="1.2"/>
+    <!-- Top-left index -->
+    <text x="-56" y="-68" fill="#18181b" font-family="Georgia, serif" font-weight="700" font-size="34">A</text>
+    <path d="M-44 -57 C-44 -57 -34 -48 -34 -42 C-34 -38 -37 -36 -40 -37 C-42 -38 -43 -39 -43.5 -40 L-41.5 -32 L-46.5 -32 L-44.5 -40 C-45 -39 -46 -38 -48 -37 C-51 -36 -54 -38 -54 -42 C-54 -48 -44 -57 -44 -57 Z" fill="#18181b"/>
+    <!-- Ornate Center Spade Crest -->
+    <path d="M0 -52 C0 -52 44 -14 44 12 C44 29 29 39 14 31 C8 28 5 23 4 19 L13 48 L-13 48 L-4 19 C-5 23 -8 28 -14 31 C-29 39 -44 29 -44 12 C-44 -14 0 -52 0 -52 Z" fill="#16181c"/>
+    <path d="M0 -30 L14 6 L0 22 L-14 6 Z" stroke="url(#brassGrad)" stroke-width="2.2" fill="none"/>
+    <circle cx="0" cy="4" r="4" fill="url(#brassGrad)"/>
+    <!-- Bottom-right subtle mirrored index -->
+    <text x="56" y="92" fill="#18181b" font-family="Georgia, serif" font-weight="700" font-size="24" text-anchor="end" opacity="0.45">A</text>
+  </g>
+
+  <!-- Foreground Tactile Clay Casino Chips -->
+  <g transform="translate(242 396)" filter="url(#chipShadow)">
+    <!-- Back Crimson Chip -->
+    <ellipse cx="-48" cy="14" rx="48" ry="20" fill="#5e0f19"/>
+    <ellipse cx="-48" cy="5" rx="48" ry="20" fill="url(#crimsonChip)" stroke="#f6e3b4" stroke-width="2.2"/>
+    <ellipse cx="-48" cy="5" rx="34" ry="13.5" fill="#7a1522" stroke="#f6e3b4" stroke-dasharray="7 6" stroke-width="2.5"/>
+    <ellipse cx="-48" cy="5" rx="22" ry="8.5" fill="#f7f0e2"/>
+
+    <!-- Front Obsidian & Brass High-Roller Chip -->
+    <ellipse cx="26" cy="19" rx="54" ry="22" fill="#0c0b0a"/>
+    <ellipse cx="26" cy="8" rx="54" ry="22" fill="#1c1917" stroke="url(#brassGrad)" stroke-width="2.8"/>
+    <ellipse cx="26" cy="8" rx="39" ry="15" fill="#141210" stroke="url(#brassGrad)" stroke-dasharray="8 6" stroke-width="3"/>
+    <ellipse cx="26" cy="8" rx="24" ry="9.5" fill="url(#brassGrad)"/>
+    <text x="26" y="12" text-anchor="middle" fill="#18120a" font-family="Georgia, serif" font-weight="700" font-size="11" letter-spacing="1.5">CLUB</text>
+  </g>
+
+  <!-- Double Architectural Frame -->
+  <rect x="18" y="18" width="476" height="476" rx="76" stroke="url(#brassGrad)" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="26" y="26" width="460" height="460" rx="68" stroke="url(#brassGrad)" stroke-opacity="0.16" stroke-width="1"/>
+</svg>
